@@ -3,15 +3,55 @@
   "version": 1,
   "repoName": "新余四中·催眠APP 拓展角色仓库",
   "cardVersion": "4.4",
-  "updatedAt": "2026-12-01 22:25:44",
+  "updatedAt": "2026-12-01 22:52:13",
+  "categories": [
+    "原创写实",
+    "二次元联动"
+  ],
+  "featuredOrder": [
+    {
+      "name": "珞珈",
+      "packageId": "xinyu-arts-duo-pack"
+    },
+    {
+      "name": "芳泽霞",
+      "packageId": "xinyu-arts-duo-pack"
+    },
+    {
+      "name": "沈美织",
+      "packageId": "orjenrn-role-pack"
+    },
+    {
+      "name": "温皋月",
+      "packageId": "orjenrn-role-pack"
+    },
+    {
+      "name": "俞纱绫",
+      "packageId": "wangfeng-role-pack"
+    },
+    {
+      "name": "林佳惠",
+      "packageId": "wangfeng-role-pack"
+    },
+    {
+      "name": "柳柚",
+      "packageId": "wangfeng-role-pack"
+    }
+  ],
   "packages": [
     {
       "id": "orjenrn-role-pack",
       "name": "新余四中·两位母亲角色包",
       "intro": "新余四中两位核心母亲角色包：沈知夏之母沈美织、温书宁之母温皋月。支持星光点解锁整包或单人邂逅。",
       "path": "packs/orjenrn-role-pack.json",
-      "version": "4.4.0",
+      "version": "4.4.1",
       "price": 8,
+      "category": "原创写实",
+      "tags": [
+        "原创写实",
+        "家长",
+        "校内关联"
+      ],
       "roleCount": 2,
       "roles": [
         "沈美织",
@@ -23,8 +63,14 @@
       "name": "新余学院·大学城角色包",
       "intro": "城北阳光大道新余学院的三位女大学生：声乐部大一新生俞纱绫、温柔大三学姐林佳惠、机敏闺蜜柳柚。支持星光点解锁。",
       "path": "packs/wangfeng-role-pack.json",
-      "version": "4.4.0",
+      "version": "4.4.1",
       "price": 12,
+      "category": "原创写实",
+      "tags": [
+        "原创写实",
+        "大学城",
+        "新余学院"
+      ],
       "roleCount": 3,
       "roles": [
         "俞纱绫",
@@ -37,8 +83,15 @@
       "name": "新余四中·艺体双姝角色包",
       "intro": "新余四中跨年级艺体双姝角色包：高三中国古典舞艺考生珞珈、高一日本艺术体操特招生芳泽霞。整包解锁 10 星光点，单人邂逅 6 星光点。",
       "path": "packs/xinyu-arts-duo-pack.json",
-      "version": "4.4.0",
+      "version": "4.4.1",
       "price": 10,
+      "category": "混合精选",
+      "tags": [
+        "原创写实",
+        "二次元联动",
+        "校内",
+        "艺体生"
+      ],
       "roleCount": 2,
       "roles": [
         "珞珈",
